@@ -1,0 +1,654 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix schema1: <http://schema.org/> .
+@prefix utpl: <http://utpl.edu.ec/ontology/> .
+
+utpl:doi_10_1007_s13197-024-06113-x a schema1:ScholarlyArticle ;
+    dc:creator "Bermudez-Medranda A.E.",
+        "Cruz-Quintana Y.",
+        "Lucas A.R.",
+        "Urena-Peralta M.O." ;
+    dc:date "2025" ;
+    dc:description "The appearance, color, texture, and flavor of fish are key sensory attributes that influence consumer perception and purchasing decisions. Along with proximate composition, these attributes should be objectively evaluated using standardized protocols for each commercial species. Dormitator latifrons holds significant aquaculture potential, especially in the Americas, due to its ability to survive out of water. However, its sensory quality has not been thoroughly evaluated. This study aimed to evaluate the proximate composition and sensory quality of live and whole eviscerated D. latifrons preserved on ice for 23 days. Analyses included ash, moisture, protein, fat content, total volatile basic nitrogen, trimethylamine, TBARS, amino acids, and fatty acids. The QIM method was applied to determine shelf life. Fresh D. latifrons muscle contained 6.71% ash, 79.86% moisture, 2.3% fat, 64.06% protein, volatile basic nitrogen < 15 mg/100 g, trimethylamine 5.77 mg/100 g, and TBARS 0.028 mg MDA/kg. Essential amino acids and unsaturated fatty acids (linoleic and oleic) predominated. Shelf life was 6 days for live fish (R2 = 0.94) and 23 days for eviscerated fish (R2 = 0.97), with demerit points highly correlated with storage time. D. latifrons exhibits high nutritional quality compared to tilapia and rainbow trout, two of the most farmed and consumed fish.  Association of Food Scientists & Technologists (India) 2024." ;
+    dc:identifier "10.1007/s13197-024-06113-x" ;
+    dc:title "Nutritional composition of Dormitator latifrons (Richardson, 1844, Perciformes, Eleotridae) and quality index method (QIM) scheme for determining its shelf life" ;
+    schema1:affiliation "Bermudez-Medranda A.E., Escuela de Posgrado. Doctorado en Ciencia de los Alimentos, Universidad Nacional Agraria La Molina, Av. La Molina S/N, La Molina, Lima, 15024, Peru, Facultad de Acuicultura y Ciencias del Mar, Departamento de Acuicultura, Pesca y Recursos Naturales Renovables. Grupo de Investigacion en Sanidad Acuicola, Inocuidad y Salud Ambiental, Universidad Tecnica de Manabi, Manabi, Bahia de Caraquez, EC130104, Ecuador",
+        "Cruz-Quintana Y., Facultad de Acuicultura y Ciencias del Mar, Departamento de Acuicultura, Pesca y Recursos Naturales Renovables. Grupo de Investigacion en Sanidad Acuicola, Inocuidad y Salud Ambiental, Universidad Tecnica de Manabi, Manabi, Bahia de Caraquez, EC130104, Ecuador",
+        "Lucas A.R., Facultad de Acuicultura y Ciencias del Mar, Departamento de Acuicultura, Pesca y Recursos Naturales Renovables. Grupo de Investigacion en Sanidad Acuicola, Inocuidad y Salud Ambiental, Universidad Tecnica de Manabi, Manabi, Bahia de Caraquez, EC130104, Ecuador",
+        "Urena-Peralta M.O., Departamento de Ingenieria de Alimentos y Productos Agropecuarios, Universidad Nacional Agraria La Molina, Av. La Molina s/n, La Molina, Lima, 15024, Peru" ;
+    schema1:author utpl:author_14018917600,
+        utpl:author_57215023109,
+        utpl:author_57216321217,
+        utpl:author_59377038700 ;
+    schema1:journal "Journal of Food Science and Technology" ;
+    utpl:Author_s__ID "14018917600",
+        "57215023109",
+        "57216321217",
+        "59377038700" .
+
+utpl:doi_10_1007_s40858-025-00693-5 a schema1:ScholarlyArticle ;
+    dc:creator "Corozo-Quinonez L.",
+        "Garces-Fiallos F.R.",
+        "Maddela N.R.",
+        "Reis A.",
+        "Roldan-Chavez L.B.",
+        "Saltos L.A." ;
+    dc:date "2025" ;
+    dc:description "The aim of this study was to evaluate the pepper (Capsicum annuum) response to six strains of Phytophthora capsici. Three inoculation methodologies were evaluated, using (i) toothpicks, (ii) infested rice grains and (iii) culture medium discs containing the pathogen. The applicability of these methods was explained through the analysis of severity and area under the disease progress curve (AUDPC) in plants of the California Wonder variety infected with six strains of P. capsici collected in the Manabi province, Ecuador. P. capsici isolates showed variations in their morphological and cultural characteristics, as well as significant differences (P  0.05) in the levels of aggressiveness and inoculation methodologies. All plants inoculated with the six P. capsici strains displayed rot symptoms of root, crown and stem, as well as wilt at different intensities. Higher levels of severity and AUDPC were achieved in plants inoculated with infected rice grains, whereas the toothpick methodology offered a better fit of the linear regression slope over the evaluation time. Among the three methodologies correlated using the different parameters of the disease, only significant high correlation was observed between AUDPC of infested rice grains and severity (P = 0.0271), AUDPC (P = 0.0269) and slope (P = 0.0382) of wooden toothpick. Based on the results, the use of the infested rice grains and toothpick methodologies could represent important alternatives for the artificial inoculation of P. capsici in Capsicum breeding research, considering their practicality as well as lower variation in the standard deviation of the samples.  The Author(s), under exclusive license to Sociedade Brasileira de Fitopatologia 2025." ;
+    dc:identifier "10.1007/s40858-025-00693-5" ;
+    dc:title "Comparative analysis of methodologies for disease aggressiveness evaluation of Phytophthora capsici in pepper plants" ;
+    schema1:affiliation "Corozo-Quinonez L., Laboratory of Phytopathology, Faculty of Agronomic Engineering, Technical University of Manabi, Experimental Campus La Teodomira, Km 13.5, Santa Ana, Manabi, Postal Code: EC130105, Ecuador",
+        "Garces-Fiallos F.R., Laboratory of Phytopathology, Faculty of Agronomic Engineering, Technical University of Manabi, Experimental Campus La Teodomira, Km 13.5, Santa Ana, Manabi, Postal Code: EC130105, Ecuador",
+        "Maddela N.R., Departamento de Ciencias Biologicas, Facultad de Ciencias de La Salud, Universidad Tecnica de Manabi, Portoviejo, 130105, Ecuador",
+        "Reis A., Embrapa Hortalicas, DF, Brasilia, Brazil",
+        "Roldan-Chavez L.B., Laboratory of Phytopathology, Faculty of Agronomic Engineering, Technical University of Manabi, Experimental Campus La Teodomira, Km 13.5, Santa Ana, Manabi, Postal Code: EC130105, Ecuador",
+        "Saltos L.A., Laboratory of Phytopathology, Faculty of Agronomic Engineering, Technical University of Manabi, Experimental Campus La Teodomira, Km 13.5, Santa Ana, Manabi, Postal Code: EC130105, Ecuador" ;
+    schema1:author utpl:author_55840886400,
+        utpl:author_56050977900,
+        utpl:author_56650913800,
+        utpl:author_57219914047,
+        utpl:author_58179653400,
+        utpl:author_59563314300 ;
+    schema1:journal "Tropical Plant Pathology" ;
+    utpl:Author_s__ID "55840886400",
+        "56050977900",
+        "56650913800",
+        "57219914047",
+        "58179653400",
+        "59563314300" .
+
+utpl:doi_10_1007_s40858-025-00719-y a schema1:ScholarlyArticle ;
+    dc:creator "Acerbi A.R.",
+        "Ceresini P.C.",
+        "Garces-Fiallos F.R.",
+        "Krug L.D.",
+        "Leardine G.V.",
+        "Moreira S.I.",
+        "Pereira D.J.",
+        "Portalanza D.",
+        "de Deus Paes Goncalves L.M.",
+        "de Lima Montan R.R.",
+        "de Moura S.S." ;
+    dc:date "2025" ;
+    dc:description "Asian soybean rust (ASR), caused by the fungus Phakopsora pachyrhizi (Pp), is the most important disease of soybean crops in Brazil. For over a decade, disease management has strategically focused on extensive, prophylactic applications of systemic, single-site chemical fungicides with high risk for resistance (especially QoIs and DMIs). Due to widespread resistance to QoIs and DMIs in the country, the efficacy of these site-specific fungicides has significantly decreased, resulting in yield losses below 20%. Since 2013, new succinate dehydrogenase inhibitor (SDHI) fungicides, also site-specific, have been included in the chemical management portfolio for ASR. However, during the 2015/2016 season, Pp isolates with a mutation in the SdhC gene were detected, resulting in the substitution of the amino acid SdhC-I86F at the target site, conferring resistance to SDHI fungicides. Subsequent surveys until 2019 indicate that SDHI resistance has become pervasive in the country. Our study aimed to determine, using specific real-time quantitative PCR (RT qPCR) detection of the SdhC-I86F mutation, the prevalence of this substitution in field populations of the ASR pathogen sampled during the 2020/21 and 2022/23 seasons in different Brazilian states. We obtained 51 Pp samples from Bahia, Goias, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Parana, Rio Grande do Sul, and Sao Paulo. We also determined the EC50 (fungicide concentration sufficient to reduce in vivo ASR severity by 50%) in samples from six distinct pathogen populations where the SdhC-I86F substitution was detected. The SdhC 86F mutant allele associated with SDHI resistance was detected in the majority Pp populations sampled. The six phenotyped populations showed reduced sensitivity to the fungicide fluxapyroxad. We conclude that the SdhC-I86F substitution remained prevalent in the country in recent cropping seasons.  The Author(s), under exclusive license to Sociedade Brasileira de Fitopatologia 2025." ;
+    dc:identifier "10.1007/s40858-025-00719-y" ;
+    dc:title "Prevalence of the SdhC I86F substitution associated with resistance to SDHI fungicides in populations of the Asian soybean rust pathogen in Brazil in recent cropping seasons" ;
+    schema1:affiliation "Acerbi A.R., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Ceresini P.C., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Garces-Fiallos F.R., Laboratory of Plant Pathology, Experimental Campus La Teodomira, Faculty of Agronomic Engineering, Technical University of Manabi, Santa Ana, EC130105, Ecuador",
+        "Krug L.D., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Leardine G.V., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Moreira S.I., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Pereira D.J., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "Portalanza D., Research Institute, Graduate School Eng. Jacobo Bucaram Ortiz, PhD Environmental Engineering Program, Faculty of Agricultural Sciences, Agrarian University of Ecuador (UAE), 25 de Julio Av, Guayaquil, EC090104, Ecuador, Center of Natural and Exact Sciences, Federal University of Santa Maria, RS, Santa Maria, 97105-900, Brazil",
+        "de Deus Paes Goncalves L.M., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "de Lima Montan R.R., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil",
+        "de Moura S.S., Department of Crop Protection, Agricultural Engineering and Soil, Sao Paulo State University (UNESP), Ilha Solteira, 15385-000, Brazil" ;
+    schema1:author utpl:author_36627490300,
+        utpl:author_55840886400,
+        utpl:author_56152800200,
+        utpl:author_57746245700,
+        utpl:author_58767942000,
+        utpl:author_59667787900,
+        utpl:author_59667788000,
+        utpl:author_59667934500,
+        utpl:author_59668083900,
+        utpl:author_59668393200,
+        utpl:author_6507211837 ;
+    schema1:journal "Tropical Plant Pathology" ;
+    utpl:Author_s__ID "36627490300",
+        "55840886400",
+        "56152800200",
+        "57746245700",
+        "58767942000",
+        "59667787900",
+        "59667788000",
+        "59667934500",
+        "59668083900",
+        "59668393200",
+        "6507211837" .
+
+utpl:doi_10_1016_j_actatropica_2025_107719 a schema1:ScholarlyArticle ;
+    dc:creator "Arrivillaga-Henriquez J.",
+        "Benitez-Ortiz W.",
+        "Chavez C.",
+        "Eleizalde M.C.",
+        "Enriquez S.",
+        "Guayaquil G.",
+        "Martinez-Fresneda M.",
+        "Mendoza M.",
+        "Navarro J.-C.",
+        "Pedelini L.",
+        "Ramirez-Iglesias J.R.",
+        "Uzcanga G.L.",
+        "Vaca F." ;
+    dc:date "2025" ;
+    dc:description "Trypanosoma evansi, a protozoan parasite of the Trypanozoon subgenus, infects domestic and wild animals, and occasionally humans, worldwide. Despite its significant impact on livestock production, epidemiological studies and molecular analyses of T. evansi based on variant surface glycoproteins (VSG) remain limited in South America. We report the first molecular identification of T. evansi in two localities in the Ecuadorian Amazon and provide phylogenetic and structural analyses of the VSG RoTat 1.2 fragment. Using a retrospective biobank approach, we analyzed DNA from blood samples of dogs and horses from small farms in the Orellana and Sucumbios provinces of the country. Three primer sets targeted the internal transcribed spacer 1 (ITS1), expression site-associated genes 6 and 7 (ESAG6/7), and VSG RoTat 1.2. Sequences were evaluated at both the nucleotide and predicted protein levels. The molecular prevalence was 19 % (5/26), including one dog from Sucumbios and one dog plus three horses from Orellana. Although ITS and ESAG phylogenies were inconclusive, VSG analysis grouped the Ecuadorian genotypes within a distinct T. evansi clade, separate from Trypanosoma equiperdum and Trypanosoma brucei. The amino acid residues of the VSGs are similar between T. evansi isolates and different from those of the other two species. However, the overall structural conservation of the VSGs analyzed portions of the Trypanozoon species suggests a preserved membrane protein functionality. These findings reveal the silent presence of T. evansi in rural Ecuador, posing risks to animals and highlighting the need for further research on native isolates.  2025 Elsevier B.V." ;
+    dc:identifier "10.1016/j.actatropica.2025.107719" ;
+    dc:title "First report of Trypanosoma evansi A-type from the Ecuadorian Amazon: Phylogenetic and structural analyses of the VSG RoTat1.2 fragment" ;
+    schema1:affiliation "Arrivillaga-Henriquez J., C.I.Z  Instituto de Investigacion en Zoonosis, Universidad Central del Ecuador, Quito, Ecuador",
+        "Benitez-Ortiz W., C.I.Z  Instituto de Investigacion en Zoonosis, Universidad Central del Ecuador, Quito, Ecuador",
+        "Chavez C., Emerging and Neglected Diseases Group, Health Sciences Faculty, Universidad Internacional SEK (UISEK), Quito, 170120, Ecuador",
+        "Eleizalde M.C., Centro de Estudios Biomedicos y Veterinarios (CEBIV), Instituto de Estudios Cientificos y Tecnologicos (IDECYT), Universidad Nacional Experimental Simon Rodriguez (UNESR), Apartado Postal 47925, Caracas, Venezuela",
+        "Enriquez S., C.I.Z  Instituto de Investigacion en Zoonosis, Universidad Central del Ecuador, Quito, Ecuador",
+        "Guayaquil G., Emerging and Neglected Diseases Group, Health Sciences Faculty, Universidad Internacional SEK (UISEK), Quito, 170120, Ecuador",
+        "Martinez-Fresneda M., Emerging and Neglected Diseases Group, Health Sciences Faculty, Universidad Internacional SEK (UISEK), Quito, 170120, Ecuador, Facultad de Arquitectura e Ingenierias, UISEK, Quito, 170120, Ecuador",
+        "Mendoza M., Centro de Estudios Biomedicos y Veterinarios (CEBIV), Instituto de Estudios Cientificos y Tecnologicos (IDECYT), Universidad Nacional Experimental Simon Rodriguez (UNESR), Apartado Postal 47925, Caracas, Venezuela",
+        "Navarro J.-C., Emerging and Neglected Diseases Group, Health Sciences Faculty, Universidad Internacional SEK (UISEK), Quito, 170120, Ecuador",
+        "Pedelini L., Universidad Internacional de Valencia (VIU), Maestria en Epidemiologia, Valencia, Spain",
+        "Ramirez-Iglesias J.R., Emerging and Neglected Diseases Group, Health Sciences Faculty, Universidad Internacional SEK (UISEK), Quito, 170120, Ecuador",
+        "Uzcanga G.L., Facultad de Ciencias de la Salud, Universidad Tecnica de Manabi (UTM), Ecuador",
+        "Vaca F., C.I.Z  Instituto de Investigacion en Zoonosis, Universidad Central del Ecuador, Quito, Ecuador" ;
+    schema1:author utpl:author_15119052200,
+        utpl:author_15221537800,
+        utpl:author_36998614600,
+        utpl:author_55684416900,
+        utpl:author_55917048200,
+        utpl:author_55917357900,
+        utpl:author_57194685623,
+        utpl:author_59495287200,
+        utpl:author_59970169600,
+        utpl:author_59970617900,
+        utpl:author_6505855470,
+        utpl:author_6507720481,
+        utpl:author_7101729257 ;
+    schema1:journal "Acta Tropica" ;
+    utpl:Author_s__ID "15119052200",
+        "15221537800",
+        "36998614600",
+        "55684416900",
+        "55917048200",
+        "55917357900",
+        "57194685623",
+        "59495287200",
+        "59970169600",
+        "59970617900",
+        "6505855470",
+        "6507720481",
+        "7101729257" .
+
+utpl:doi_10_1016_j_biosx_2025_100618 a schema1:ScholarlyArticle ;
+    dc:creator "Anchundia Loor A.M.",
+        "Canarte E.A.",
+        "Diaz Alarcon L.S.",
+        "Falconi Velez M.A.",
+        "Garcia Garcia G.P.",
+        "Intriago Flor F.G.",
+        "Jadan-Piedra C.",
+        "Piedra F.J.",
+        "Vega E.P.",
+        "Velez G.V.",
+        "Verdugo D.N." ;
+    dc:date "2025" ;
+    dc:description "The authors regret < Erika Alvarez Canarte a, Guilber Vergara Velezb, Frank Guillermo Intriago Florc, Efrain Perez Vegad, Miguel Andres Falconi Velezd, Delia Noriega Verdugoe, Genesis Pamela Garcia Garciaf, Livis Sharith Diaz Alarconf, Andres Miguel Anchundia Loor,g Carlos Jadan-Piedrah, Felipe Jadan Piedraf a Maestria en Ingenieria Quimica. Facultad de Posgrado. Universidad Tecnica de Manabi. Portoviejo, Ecuador b Talleres y Laboratorios Carrera de Agroindustria. Escuela Superior Politecnica Agropecuaria de Manabi, Manuel Felix Lopez, ESPAM-MFL, Calceta. 130250, Ecuador cDepartamento de Posgrado. Facultad de Posgrado. Universidad Tecnica de Manabi, Chone, Ecuador. d Departamento de Quimica. Facultad de Ciencias Basicas. Universidad Tecnica de Manabi, Portoviejo, Ecuador. e Facultad de Ciencias e Ingenieria. Universidad Estatal de Milagro (UNEMI). Ecuador. f Departamento de procesos Quimicos Alimentos y Biotecnologia. Facultad de Ingenieria y Ciencias Aplicadas. Universidad Tecnica de Manabi. Portoviejo Ecuador. g Carrera de Ingenieria Industrial. Facultad de Ingenieria y Ciencias Aplicadas. Universidad Tecnica de Manabi. h Carrera de Agroindustria. Escuela Superior Politecnica Agropecuaria de Manabi, Manuel Felix Lopez, ESPAM-MFL, Calceta. 130250, Ecuador.>. The authors would like to apologise for any inconvenience caused.  2025 The Author(s)" ;
+    dc:identifier "10.1016/j.biosx.2025.100618" ;
+    dc:title "Corrigendum to Cereals as sources of lysine in the reformulation of meat products. Evaluation using a biosensor [Biosens. Bioelectron. : X (2025) 23 100592](S2590137025000196)(10.1016/j.biosx.2025.100592)" ;
+    schema1:affiliation "Anchundia Loor A.M., Carrera de Ingenieria Industrial, Facultad de Ingenieria y Ciencias Aplicadas, Universidad Tecnica de Manabi, Ecuador",
+        "Canarte E.A., Maestria en Ingenieria Quimica, Facultad de Posgrado, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Diaz Alarcon L.S., Departamento de Procesos Quimicos Alimentos y Biotecnologia, Facultad de Ingenieria y Ciencias Aplicadas, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Falconi Velez M.A., Departamento de Quimica, Facultad de Ciencias Basicas, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Garcia Garcia G.P., Departamento de Procesos Quimicos Alimentos y Biotecnologia, Facultad de Ingenieria y Ciencias Aplicadas, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Intriago Flor F.G., Departamento de Posgrado, Facultad de Posgrado, Universidad Tecnica de Manabi, Chone, Ecuador",
+        "Jadan-Piedra C., Carrera de Agroindustria, Escuela Superior Politecnica Agropecuaria de Manabi, Manuel Felix Lopez, ESPAM-MFL, Calceta, 130250, Ecuador",
+        "Piedra F.J., Departamento de Procesos Quimicos Alimentos y Biotecnologia, Facultad de Ingenieria y Ciencias Aplicadas, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Vega E.P., Departamento de Quimica, Facultad de Ciencias Basicas, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Velez G.V., Carrera de Agroindustria, Talleres y Laboratorios, Escuela Superior Politecnica Agropecuaria de Manabi, Manuel Felix Lopez, ESPAM-MFL, Calceta, Calceta, 130250, Ecuador",
+        "Verdugo D.N., Facultad de Ciencias e Ingenieria, Universidad Estatal de Milagro (UNEMI), Ecuador" ;
+    schema1:author utpl:author_57194110150,
+        utpl:author_58672311900,
+        utpl:author_59294402900,
+        utpl:author_59297845200,
+        utpl:author_59458028000,
+        utpl:author_59659064800,
+        utpl:author_59660190800,
+        utpl:author_59660190900,
+        utpl:author_59717053900,
+        utpl:author_59717201300,
+        utpl:author_59717355400 ;
+    schema1:journal "Biosensors and Bioelectronics: X" ;
+    utpl:Author_s__ID "57194110150",
+        "58672311900",
+        "59294402900",
+        "59297845200",
+        "59458028000",
+        "59659064800",
+        "59660190800",
+        "59660190900",
+        "59717053900",
+        "59717201300",
+        "59717355400" .
+
+utpl:doi_10_1016_j_indcrop_2025_121296 a schema1:ScholarlyArticle ;
+    dc:creator "Aguayo M.G.",
+        "Alejandro-Martin S.",
+        "Azocar L.",
+        "Fernandez-Andrade K.J.",
+        "Ocampo-Bustamante J.V.",
+        "Rodriguez-Diaz J.M." ;
+    dc:date "2025" ;
+    dc:description "Biomass pyrolysis allows waste valorisation by converting it into valuable liquids. Elevated acid and oxygen compound concentrations diminish pyrolytic liquid quality. This study assessed biomass torrefaction's effect on decreasing acid content in pyrolysis and increasing value-added compounds. Chilean oak received four torrefaction treatments with variations in final temperatures and isothermal durations. Biomass samples underwent pyrolysis using a thermogravimetric analyser and an analytical pyroliser to assess kinetic behaviour and identify decomposition products. Torr3 (573 K, 30 min) exhibited the highest torrefaction severity index (TSI). Results indicated that elevated TSI correlated with a 3.29 % decrease in hemicellulose content, a nearly 90 % increase in total lignin, and stable cellulose levels. The activation energy for biomass decomposition rose with TSI. The results indicated that torrefaction enhances lignin-carbohydrate complex formation, allowing for effective pyrolysis control via temperature modifications. Thus, torrefaction enhanced temperature-dependent selectivity in pyrolysis, resulting in 30 % ketones, 37 % phenols, 16 % furans, and 2 % acids. Torrefaction raises the quality of pyrolytic products through efficient biomass pre-treatment.  2025 The Authors" ;
+    dc:identifier "10.1016/j.indcrop.2025.121296" ;
+    dc:title "Assessing the contribution of torrefaction during Chilean Oak pyrolysis: A kinetic/thermodynamic study and evolved gases compositional analysis" ;
+    schema1:affiliation "Aguayo M.G., Department of Process Engineering and Bioproducts, Engineering Faculty, Universidad del Bio-Bio, Concepcion, 4030000, Chile, Centro de Biomateriales y Nanotecnologia, Universidad del Bio-Bio, Concepcion, 4081112, Chile, Centro Nacional de Excelencia para la Industria de la Madera (CENAMAD) - ANID BASAL FB210015, Pontificia Universidad Catolica de Chile, Santiago, Chile",
+        "Alejandro-Martin S., Laboratory of Gas Chromatography and Analytical Pyrolysis, Universidad del Bio-Bio, Concepcion, 4030000, Chile, Department of Process Engineering and Bioproducts, Engineering Faculty, Universidad del Bio-Bio, Concepcion, 4030000, Chile",
+        "Azocar L., Universidad Catolica de la Santisima Concepcion, Centro de Energia, Concepcion, Chile",
+        "Fernandez-Andrade K.J., Laboratory of Gas Chromatography and Analytical Pyrolysis, Universidad del Bio-Bio, Concepcion, 4030000, Chile, Department of Process Engineering and Bioproducts, Engineering Faculty, Universidad del Bio-Bio, Concepcion, 4030000, Chile",
+        "Ocampo-Bustamante J.V., Laboratory of Gas Chromatography and Analytical Pyrolysis, Universidad del Bio-Bio, Concepcion, 4030000, Chile",
+        "Rodriguez-Diaz J.M., Departamento de Procesos Quimicos, Biotecnologia y Alimentos, Facultad de Ingenierias y Ciencias Aplicadas, Universidad Tecnica de Manabi, Portoviejo, 130105, Ecuador, Laboratorio de Analisis Quimicos y Biotecnologicos, Instituto de Investigacion, Univ. Tecnica de Manabi, Portoviejo, Ecuador" ;
+    schema1:author utpl:author_24337269300,
+        utpl:author_37098568400,
+        utpl:author_56625718200,
+        utpl:author_57219121806,
+        utpl:author_57721664300,
+        utpl:author_59940252200 ;
+    schema1:journal "Industrial Crops and Products" ;
+    utpl:Author_s__ID "24337269300",
+        "37098568400",
+        "56625718200",
+        "57219121806",
+        "57721664300",
+        "59940252200" .
+
+utpl:doi_10_1016_j_jpsychores_2025_112150 a schema1:ScholarlyArticle ;
+    dc:creator "Lapo-Talledo G.J.",
+        "Montes-Escobar K.",
+        "Parraga-Alava J.",
+        "Rodrigues A.L.S.",
+        "Siteneski A." ;
+    dc:date "2025" ;
+    dc:description "Introduction: Mental health disorders may begin in childhood or adolescence, and hospitalization is usually indicative of severity. Objectives: This study aimed to analyze hospitalizations for mental health disorders in pediatric population of Ecuador. Methods: We examined eight years of nationwide data, focusing on sociodemographic factors, types of disorders, and length of hospital stays for each mental health disorder based on ICD-10 criteria. Data were obtained from the Ecuadorian National Institute of Statistics and Censuses. Logistic regression models were performed to calculate adjusted odds ratios (aOR). Results: Between 2015 and 2022, 15,521 hospitalizations for mental health disorders were recorded for pediatric population in Ecuador. The highest observed hospitalization rates were 7.69 per 100,000 inhabitants for psychoactive substance use disorders, 7.66 for depressive disorders and 2.75 for schizophrenia spectrum disorders. Hospitalizations for depressive disorders in the pediatric population peaked in 2022 with 15.44 hospitalizations per 100,000. Higher odds of hospitalization for depressive disorders were observed in females (aOR 2.54, 95 % CI 2.342.76). Males were more frequently hospitalized for mental and behavioral disorders due to psychoactive substance than females. Adolescents aged 1519 years were more likely to be hospitalized for depressive or psychoactive substance use disorders. Mental and behavioral disorders related to psychoactive substance use were associated with shorter hospital stays, typically 2 days, while depressive disorders often required stays of >11 days. Conclusion: Our results provide data for further research and development of more comprehensive mental health strategies in the pediatric population in low- and middle-income countries such as Ecuador.  2025 Elsevier Inc." ;
+    dc:identifier "10.1016/j.jpsychores.2025.112150" ;
+    dc:title "Children and adolescents mental health in Ecuador: High rates of mental and behavioral disorders due to psychoactive substance use and depression" ;
+    schema1:affiliation "Lapo-Talledo G.J., Medicine Career, Pontificia Universidad Catolica del Ecuador Sede Esmeraldas, Esmeraldas, Esmeraldas, Ecuador",
+        "Montes-Escobar K., Departamento de Matematicas y Estadistica, Facultad de Ciencias Basicas, Universidad Tecnica de Manabi, Manabi, Portoviejo, Ecuador",
+        "Parraga-Alava J., Departamento de Matematicas y Estadistica, Facultad de Ciencias Basicas, Universidad Tecnica de Manabi, Manabi, Portoviejo, Ecuador, Faculty of Informatics Sciences, Universidad Tecnica de Manabi, Manabi, Portoviejo, Ecuador",
+        "Rodrigues A.L.S., Department of Biochemistry, Center of Biological Sciences, Federal University of Santa Catarina, Santa Catarina, Florianopolis, Brazil",
+        "Siteneski A., Medicine Career, Faculty of Health Sciences, Universidad Tecnica de Manabi, Manabi, Portoviejo, Ecuador, Research Direction, Universidad Tecnica de Manabi, Manabi, Portoviejo, Ecuador" ;
+    schema1:author utpl:author_35518147800,
+        utpl:author_57191160035,
+        utpl:author_57193428877,
+        utpl:author_57219254992,
+        utpl:author_57927963400 ;
+    schema1:journal "Journal of Psychosomatic Research" ;
+    utpl:Author_s__ID "35518147800",
+        "57191160035",
+        "57193428877",
+        "57219254992",
+        "57927963400" .
+
+utpl:doi_10_1038_s41598-025-95918-7 a schema1:ScholarlyArticle ;
+    dc:creator "Acosta A.",
+        "Barrera M.",
+        "Burbano A.",
+        "Camargo G.",
+        "DelaTorre E.",
+        "Dietze K.",
+        "Hoffman B.",
+        "Jarrin D.",
+        "Maldonado A.",
+        "Mello B.",
+        "Salas J." ;
+    dc:date "2025" ;
+    dc:description "Despite existing knowledge of bluetongue disease (BT) in Latin America, little information is available on its actual spread and overall burden. As a vector-borne disease, high-risk areas for BT coincide with environmental conditions favourable for the prevailing vector. In Ecuador, information on the presence of BT is limited to singled out virological findings. In this study, we obtained serological evidence for BT virus exposure from the passive surveillance system of the National Veterinary Service, which monitors reproductive-vesicular diseases, including FMD and BT, as part of differential diagnosis. Bioclimatic factors relevant to Culicoides development as the main vector and host abundance at the parish level were considered as risk factors and analysed using a logistic regression model. The results reveal widespread evidence of bluetongue virus exposure, geographically aligning with favourable vector ecosystems within a temperature range of 1232 C. Key variables for predicting high-risk BT areas include cattle population, maximum temperature of the warmest month, minimum temperature of the coldest month, temperature seasonality, and precipitation of the driest month. This analysis, the first of its kind for an Andean country with diverse ecosystems, provides a foundation for initial strategic approaches for targeted surveillance and control measures, considering a One Health approach.  The Author(s) 2025." ;
+    dc:identifier "10.1038/s41598-025-95918-7" ;
+    dc:title "Linking vector favourable environmental conditions with serological evidence of widespread bluetongue virus exposure in livestock in Ecuador" ;
+    schema1:affiliation "Acosta A., Friedrich-Loeffler-Institut, Greifswald, Germany, Preventive Veterinary Medicine Department, School of Veterinary Medicine, University of Sao Paulo, Sao Paulo, Brazil, Department of Epidemiology, Disease Surveillance and Risk Assessment, Swedish Veterinary Agency, SVA, Ulls vag 2B, Uppsala, 75189, Sweden",
+        "Barrera M., Veterinary Department, Faculty of Veterinary Sciences, Universidad Tecnica de Manabi, Portoviejo, Ecuador",
+        "Burbano A., Agencia de Regulacion y Control Fito y Zoosanitario-Agrocalidad, Quito, Ecuador",
+        "Camargo G., Preventive Veterinary Medicine Department, School of Veterinary Medicine, University of Sao Paulo, Sao Paulo, Brazil",
+        "DelaTorre E., Agencia de Regulacion y Control Fito y Zoosanitario-Agrocalidad, Quito, Ecuador",
+        "Dietze K., Friedrich-Loeffler-Institut, Greifswald, Germany",
+        "Hoffman B., Friedrich-Loeffler-Institut, Greifswald, Germany",
+        "Jarrin D., Agencia de Regulacion y Control Fito y Zoosanitario-Agrocalidad, Quito, Ecuador",
+        "Maldonado A., Agencia de Regulacion y Control Fito y Zoosanitario-Agrocalidad, Quito, Ecuador",
+        "Mello B., Preventive Veterinary Medicine Department, School of Veterinary Medicine, University of Sao Paulo, Sao Paulo, Brazil",
+        "Salas J., Agencia de Regulacion y Control Fito y Zoosanitario-Agrocalidad, Quito, Ecuador" ;
+    schema1:author utpl:author_23097366400,
+        utpl:author_24376081600,
+        utpl:author_25959032400,
+        utpl:author_57190396708,
+        utpl:author_57200678130,
+        utpl:author_57327313800,
+        utpl:author_58248596000,
+        utpl:author_58984807800,
+        utpl:author_58984970700,
+        utpl:author_58985133300,
+        utpl:author_58985293600 ;
+    schema1:journal "Scientific Reports" ;
+    utpl:Author_s__ID "23097366400",
+        "24376081600",
+        "25959032400",
+        "57190396708",
+        "57200678130",
+        "57327313800",
+        "58248596000",
+        "58984807800",
+        "58984970700",
+        "58985133300",
+        "58985293600" .
+
+utpl:doi_10_1057_s41599-025-04371-4 a schema1:ScholarlyArticle ;
+    dc:creator "Restrepo Echavarria R." ;
+    dc:date "2025" ;
+    dc:description "Are free will and moral responsibility possible in a world where choices are the inevitable consequences of past causes governed by physical law? Both libertarian and hard incompatibilist theories suggest not. By contrast, this paper develops an account of freedom as self-government, motivated by the need to address key challenges: the need for a broad understanding of free will beyond the limitation of liability, the charge that it proceeds by equivocation, the problem of the lawful causal origins of choice, the recognition of degrees of freedom and moral responsibility, and the risk of conformist functionalism. The framework of freedom as self-government integrates five key ideas. One, it recognizes a wider realm of autonomy for which freedom is relevant, anchored in non-domination. It holds that it is identified by the cognitive and practical role it has in liberation movements against domination, which aims to protect and secure wide capacities for choice. Two, it does not proceed by equivocation, but rather is grounded in a robust compatibilist tradition of thinking about free will from Plato onwards, present in both common and expert circles today. Three, it acknowledges that relative to all causes governed by physical law, no person has free will and moral responsibility. However, drawing from the model of the physical relativity of motion, it argues that the frame of reference of freedom as self-government is also valid, that relative to it people can be free, and that this frame of reference is the more relevant to adopt. Four, the view presented also suggests that in contrast to libertarian and hard incompatibilist doctrines, it can parsimoniously acknowledge degrees of freedom and proportional responsibility. And five, the present view suggests that the functionalist methodological component of freedom as self-government does not have to lead to conformity with de facto evil, if coupled with moral realism.  The Author(s) 2025." ;
+    dc:identifier "10.1057/s41599-025-04371-4" ;
+    dc:title "Freedom as self-government" ;
+    schema1:affiliation "Restrepo Echavarria R., Facultad de Ciencias Humanisticas y Sociales, Universidad Tecnica de Manabi, Portoviejo, Ecuador" ;
+    schema1:author utpl:author_59557844800 ;
+    schema1:journal "Humanities and Social Sciences Communications" ;
+    utpl:Author_s__ID "59557844800" .
+
+utpl:doi_10_47193_mafis_3832025010710 a schema1:ScholarlyArticle ;
+    dc:creator "Alio J.J.",
+        "Briones-Mendoza J.",
+        "Lucas-Fernandez A.A.",
+        "Mendoza-Nieto K.",
+        "Vera-Garcia L." ;
+    dc:date "2025" ;
+    dc:description "The southern rock bass (Paralabrax callaensis) is one of the main demersal species caught by artisanal fishers in Ecuador. However, local information on its life history is limited, prompting a study of its age, growth, and reproduction to provide data supporting the sustainable management of the species. A total of 162 specimens were collected from artisanal fisheries in Las Pinas fishing cove, Manta, Ecuador, between May 2018 and April 2019. Six age groups were identified based on the annual rings observed in otoliths (saggitae). The average total length (TL) of males was 32.1  6.2 cm, while that of females was 33.7  7.1 cm, L = 67.59  0.02 cm (95% CI) and K = 0.21 year-1  0.01 (95% CI). The length-weight relationship showed a value of b = 2.94 for combined sexes, indicating an isometric growth pattern. Regarding reproduction, the sex ratio was 1.05M:1F, not differing significantly from the expected ratio. The gonadosomatic index (GSI) reached its highest values during transitional months, while the lowest values were observed during the dry season (June-November). The size and age at sexual maturity were estimated at L50 = 33.63 cm TL and A50 = 3.24 years for combined sexes. Results provide key biological information about P. callaensis, revealing its vulnerability due to its slow growth and late maturity.  2025, National Institute of Fisheries Research and Development. All rights reserved." ;
+    dc:identifier "10.47193/mafis.3832025010710" ;
+    dc:title "Life history of Paralabrax callaensis (Starks, 1906) in Las Pinas Fishing Cove, Manabi, Ecuador; [Historia de vida de Paralabrax callaensis (Starks, 1906) en la caleta pesquera Las Pinas, Manabi, Ecuador]" ;
+    schema1:affiliation "Alio J.J., Departamento de Procesos Quimicos, Alimentos y Biotecnologia, Facultad de Ingenieria y Ciencias Aplicadas, Universidad Tecnica de Manabi (UTM), Portoviejo, Ecuador",
+        "Briones-Mendoza J., Facultad Ciencias de la Vida y Tecnologias, Universidad Laica Eloy Alfaro de Manabi (ULEAM), Av. Circunvalacion-Via a San Mateo, Manta, Ecuador",
+        "Lucas-Fernandez A.A., Facultad Ciencias de la Vida y Tecnologias, Universidad Laica Eloy Alfaro de Manabi (ULEAM), Av. Circunvalacion-Via a San Mateo, Manta, Ecuador",
+        "Mendoza-Nieto K., Facultad Ciencias de la Vida y Tecnologias, Universidad Laica Eloy Alfaro de Manabi (ULEAM), Av. Circunvalacion-Via a San Mateo, Manta, Ecuador",
+        "Vera-Garcia L., Facultad Ciencias de la Vida y Tecnologias, Universidad Laica Eloy Alfaro de Manabi (ULEAM), Av. Circunvalacion-Via a San Mateo, Manta, Ecuador" ;
+    schema1:author utpl:author_57192163040,
+        utpl:author_57925507300,
+        utpl:author_59969973600,
+        utpl:author_59970542300,
+        utpl:author_7101661044 ;
+    schema1:journal "Marine and Fishery Sciences" ;
+    utpl:Author_s__ID "57192163040",
+        "57925507300",
+        "59969973600",
+        "59970542300",
+        "7101661044" .
+
+utpl:author_14018917600 a schema1:Person ;
+    schema1:identifier "14018917600" ;
+    schema1:name "Cruz-Quintana Y." .
+
+utpl:author_15119052200 a schema1:Person ;
+    schema1:identifier "15119052200" ;
+    schema1:name "Eleizalde M.C." .
+
+utpl:author_15221537800 a schema1:Person ;
+    schema1:identifier "15221537800" ;
+    schema1:name "Pedelini L." .
+
+utpl:author_23097366400 a schema1:Person ;
+    schema1:identifier "23097366400" ;
+    schema1:name "Barrera M." .
+
+utpl:author_24337269300 a schema1:Person ;
+    schema1:identifier "24337269300" ;
+    schema1:name "Azocar L." .
+
+utpl:author_24376081600 a schema1:Person ;
+    schema1:identifier "24376081600" ;
+    schema1:name "Hoffman B." .
+
+utpl:author_25959032400 a schema1:Person ;
+    schema1:identifier "25959032400" ;
+    schema1:name "Dietze K." .
+
+utpl:author_35518147800 a schema1:Person ;
+    schema1:identifier "35518147800" ;
+    schema1:name "Rodrigues A.L.S." .
+
+utpl:author_36627490300 a schema1:Person ;
+    schema1:identifier "36627490300" ;
+    schema1:name "Moreira S.I." .
+
+utpl:author_36998614600 a schema1:Person ;
+    schema1:identifier "36998614600" ;
+    schema1:name "Ramirez-Iglesias J.R." .
+
+utpl:author_37098568400 a schema1:Person ;
+    schema1:identifier "37098568400" ;
+    schema1:name "Aguayo M.G." .
+
+utpl:author_55684416900 a schema1:Person ;
+    schema1:identifier "55684416900" ;
+    schema1:name "Navarro J.-C." .
+
+utpl:author_55917048200 a schema1:Person ;
+    schema1:identifier "55917048200" ;
+    schema1:name "Vaca F." .
+
+utpl:author_55917357900 a schema1:Person ;
+    schema1:identifier "55917357900" ;
+    schema1:name "Enriquez S." .
+
+utpl:author_56050977900 a schema1:Person ;
+    schema1:identifier "56050977900" ;
+    schema1:name "Reis A." .
+
+utpl:author_56152800200 a schema1:Person ;
+    schema1:identifier "56152800200" ;
+    schema1:name "Portalanza D." .
+
+utpl:author_56625718200 a schema1:Person ;
+    schema1:identifier "56625718200" ;
+    schema1:name "Rodriguez-Diaz J.M." .
+
+utpl:author_56650913800 a schema1:Person ;
+    schema1:identifier "56650913800" ;
+    schema1:name "Maddela N.R." .
+
+utpl:author_57190396708 a schema1:Person ;
+    schema1:identifier "57190396708" ;
+    schema1:name "Burbano A." .
+
+utpl:author_57191160035 a schema1:Person ;
+    schema1:identifier "57191160035" ;
+    schema1:name "Siteneski A." .
+
+utpl:author_57192163040 a schema1:Person ;
+    schema1:identifier "57192163040" ;
+    schema1:name "Briones-Mendoza J." .
+
+utpl:author_57193428877 a schema1:Person ;
+    schema1:identifier "57193428877" ;
+    schema1:name "Parraga-Alava J." .
+
+utpl:author_57194110150 a schema1:Person ;
+    schema1:identifier "57194110150" ;
+    schema1:name "Piedra F.J." .
+
+utpl:author_57194685623 a schema1:Person ;
+    schema1:identifier "57194685623" ;
+    schema1:name "Martinez-Fresneda M." .
+
+utpl:author_57200678130 a schema1:Person ;
+    schema1:identifier "57200678130" ;
+    schema1:name "Acosta A." .
+
+utpl:author_57215023109 a schema1:Person ;
+    schema1:identifier "57215023109" ;
+    schema1:name "Bermudez-Medranda A.E." .
+
+utpl:author_57216321217 a schema1:Person ;
+    schema1:identifier "57216321217" ;
+    schema1:name "Urena-Peralta M.O." .
+
+utpl:author_57219121806 a schema1:Person ;
+    schema1:identifier "57219121806" ;
+    schema1:name "Alejandro-Martin S." .
+
+utpl:author_57219254992 a schema1:Person ;
+    schema1:identifier "57219254992" ;
+    schema1:name "Montes-Escobar K." .
+
+utpl:author_57219914047 a schema1:Person ;
+    schema1:identifier "57219914047" ;
+    schema1:name "Saltos L.A." .
+
+utpl:author_57327313800 a schema1:Person ;
+    schema1:identifier "57327313800" ;
+    schema1:name "Jarrin D." .
+
+utpl:author_57721664300 a schema1:Person ;
+    schema1:identifier "57721664300" ;
+    schema1:name "Fernandez-Andrade K.J." .
+
+utpl:author_57746245700 a schema1:Person ;
+    schema1:identifier "57746245700" ;
+    schema1:name "Krug L.D." .
+
+utpl:author_57925507300 a schema1:Person ;
+    schema1:identifier "57925507300" ;
+    schema1:name "Mendoza-Nieto K." .
+
+utpl:author_57927963400 a schema1:Person ;
+    schema1:identifier "57927963400" ;
+    schema1:name "Lapo-Talledo G.J." .
+
+utpl:author_58179653400 a schema1:Person ;
+    schema1:identifier "58179653400" ;
+    schema1:name "Corozo-Quinonez L." .
+
+utpl:author_58248596000 a schema1:Person ;
+    schema1:identifier "58248596000" ;
+    schema1:name "Salas J." .
+
+utpl:author_58672311900 a schema1:Person ;
+    schema1:identifier "58672311900" ;
+    schema1:name "Jadan-Piedra C." .
+
+utpl:author_58767942000 a schema1:Person ;
+    schema1:identifier "58767942000" ;
+    schema1:name "de Moura S.S." .
+
+utpl:author_58984807800 a schema1:Person ;
+    schema1:identifier "58984807800" ;
+    schema1:name "Mello B." .
+
+utpl:author_58984970700 a schema1:Person ;
+    schema1:identifier "58984970700" ;
+    schema1:name "Camargo G." .
+
+utpl:author_58985133300 a schema1:Person ;
+    schema1:identifier "58985133300" ;
+    schema1:name "Maldonado A." .
+
+utpl:author_58985293600 a schema1:Person ;
+    schema1:identifier "58985293600" ;
+    schema1:name "DelaTorre E." .
+
+utpl:author_59294402900 a schema1:Person ;
+    schema1:identifier "59294402900" ;
+    schema1:name "Anchundia Loor A.M." .
+
+utpl:author_59297845200 a schema1:Person ;
+    schema1:identifier "59297845200" ;
+    schema1:name "Vega E.P." .
+
+utpl:author_59377038700 a schema1:Person ;
+    schema1:identifier "59377038700" ;
+    schema1:name "Lucas A.R." .
+
+utpl:author_59458028000 a schema1:Person ;
+    schema1:identifier "59458028000" ;
+    schema1:name "Falconi Velez M.A." .
+
+utpl:author_59495287200 a schema1:Person ;
+    schema1:identifier "59495287200" ;
+    schema1:name "Arrivillaga-Henriquez J." .
+
+utpl:author_59557844800 a schema1:Person ;
+    schema1:identifier "59557844800" ;
+    schema1:name "Restrepo Echavarria R." .
+
+utpl:author_59563314300 a schema1:Person ;
+    schema1:identifier "59563314300" ;
+    schema1:name "Roldan-Chavez L.B." .
+
+utpl:author_59659064800 a schema1:Person ;
+    schema1:identifier "59659064800" ;
+    schema1:name "Diaz Alarcon L.S." .
+
+utpl:author_59660190800 a schema1:Person ;
+    schema1:identifier "59660190800" ;
+    schema1:name "Intriago Flor F.G." .
+
+utpl:author_59660190900 a schema1:Person ;
+    schema1:identifier "59660190900" ;
+    schema1:name "Garcia Garcia G.P." .
+
+utpl:author_59667787900 a schema1:Person ;
+    schema1:identifier "59667787900" ;
+    schema1:name "de Lima Montan R.R." .
+
+utpl:author_59667788000 a schema1:Person ;
+    schema1:identifier "59667788000" ;
+    schema1:name "Leardine G.V." .
+
+utpl:author_59667934500 a schema1:Person ;
+    schema1:identifier "59667934500" ;
+    schema1:name "Pereira D.J." .
+
+utpl:author_59668083900 a schema1:Person ;
+    schema1:identifier "59668083900" ;
+    schema1:name "Acerbi A.R." .
+
+utpl:author_59668393200 a schema1:Person ;
+    schema1:identifier "59668393200" ;
+    schema1:name "de Deus Paes Goncalves L.M." .
+
+utpl:author_59717053900 a schema1:Person ;
+    schema1:identifier "59717053900" ;
+    schema1:name "Verdugo D.N." .
+
+utpl:author_59717201300 a schema1:Person ;
+    schema1:identifier "59717201300" ;
+    schema1:name "Velez G.V." .
+
+utpl:author_59717355400 a schema1:Person ;
+    schema1:identifier "59717355400" ;
+    schema1:name "Canarte E.A." .
+
+utpl:author_59940252200 a schema1:Person ;
+    schema1:identifier "59940252200" ;
+    schema1:name "Ocampo-Bustamante J.V." .
+
+utpl:author_59969973600 a schema1:Person ;
+    schema1:identifier "59969973600" ;
+    schema1:name "Lucas-Fernandez A.A." .
+
+utpl:author_59970169600 a schema1:Person ;
+    schema1:identifier "59970169600" ;
+    schema1:name "Chavez C." .
+
+utpl:author_59970542300 a schema1:Person ;
+    schema1:identifier "59970542300" ;
+    schema1:name "Vera-Garcia L." .
+
+utpl:author_59970617900 a schema1:Person ;
+    schema1:identifier "59970617900" ;
+    schema1:name "Guayaquil G." .
+
+utpl:author_6505855470 a schema1:Person ;
+    schema1:identifier "6505855470" ;
+    schema1:name "Uzcanga G.L." .
+
+utpl:author_6507211837 a schema1:Person ;
+    schema1:identifier "6507211837" ;
+    schema1:name "Ceresini P.C." .
+
+utpl:author_6507720481 a schema1:Person ;
+    schema1:identifier "6507720481" ;
+    schema1:name "Benitez-Ortiz W." .
+
+utpl:author_7101661044 a schema1:Person ;
+    schema1:identifier "7101661044" ;
+    schema1:name "Alio J.J." .
+
+utpl:author_7101729257 a schema1:Person ;
+    schema1:identifier "7101729257" ;
+    schema1:name "Mendoza M." .
+
+utpl:author_55840886400 a schema1:Person ;
+    schema1:identifier "55840886400" ;
+    schema1:name "Garces-Fiallos F.R." .
+
